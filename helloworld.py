@@ -1,13 +1,3 @@
-def superman():
-    # print ('I am the only superman in the area') 
-    print ('I am the only superman in the area')
-    print ('I am the only superman in the area')
+import mymodule
 
-superman() 
-
-print('hello_world')
-
-var1= ('obi is a boy')
-
-print(var1)
- 
+mymodule.greeting("Alice")
