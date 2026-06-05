@@ -1,10 +1,14 @@
 #Palindrome_checker
 
-My_list = ['mummy', 'hannah', 'murder for a jar of red rum', 'mom', 'seagull', 'tomato', 'no lemon', 'no melon', 'some men interpret nine memos', 'madam']
+My_list = ['mummy', 'hannah', 'murder for a jar of red rum', 'mom', 'seagull', 'tomato', 'no lemon, no melon', 'some men interpret nine memos', 'madam']
 
-palindromes= [word
-              for word in My_list
-              if word == word [::-1]
-              ]
+def is_palindrome(text):
+    cleaned_text = " ".join (word for word in text if word .isalnum())
+    return cleaned_text ==cleaned_text[::-1]
 
-print(palindromes) 
+for word in My_list:
+    if is_palindrome(word):
+        print (f'{word} is palindrome')
+    else:
+        print(f'{word} is not a palindrome')
+              
