@@ -37,9 +37,4 @@
 # print(f'Some of my favorite ({Food2}) include: ({Food1} {Food2} and {Food3} {Food2})')
 # print(f'I stay in ({Location1}), schooled in ({Location3}) and currently in ({Location2})')
 
-# import datetime
-
-# x = datetime.datetime.now()
-
-# print(x.strftime("%A" " " "%B" " " "%Y"))
 
