@@ -53,3 +53,5 @@
 # var1= "Obi is a boy"
 # var2= "Ada is a girl"
 # print(var1 +" "+ var2) #The + operator is used to concatenate (combine) two strings. In this case, it will combine the string var
+
+
