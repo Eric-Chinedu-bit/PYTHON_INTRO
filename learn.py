@@ -15,8 +15,14 @@
 # print(type(list1))
 # print(list1[1])
 
+# import json
 
-# list1 =[ "Eric", "Ricky", "Eating", "Football", "Chinedu", "Oha", "soup", "vegetable", "Umuabia", "Aba", "Owerri"]
+# x = '{ "name_1":"Eric", "nick_name":"Ricky", "hobby_1":"Eating"}'
+
+# y = json.loads(x)
+# print(y["nick_name"])
+# print(y)
+
 # last_name=(list1[4])
 # first_name= (list1[0])
 # nick_name=(list1[1])
@@ -37,4 +43,90 @@
 # print(f'Some of my favorite ({Food2}) include: ({Food1} {Food2} and {Food3} {Food2})')
 # print(f'I stay in ({Location1}), schooled in ({Location3}) and currently in ({Location2})')
 
+
+# score = 70
+# if score >= 70 and score <= 100:
+#     print("You got an A")
+# else:
+#     print("")
+    
+# if score >= 60 and score <= 69:
+#     print("You got a B")
+# else:
+#     print("")
+    
+# if score >= 50 and score <= 59:
+#     print("You got a C")
+# else:
+#     print("")
+    
+# if score >= 45 and score <= 49:
+#     print("You got a D")
+# else:
+#     print("")
+
+# if score >= 40 and score <= 44:
+#     print("You got a E")
+# else:
+#     print("")
+    
+# if score >= 0 and score <= 39:
+#     print("You got an F")
+# else:
+#     print("")
+
+# if score >= 40 and score <= 100:
+#     print("You passed")
+# else:
+#     print("You failed")
+
+# import json
+
+# x = {
+#   "name": "Eric",
+#   "age": 21,
+#   "married": False,
+#   "divorced": False,
+#   "children": None,
+#   "pets": "Dog",
+#   "cars": [
+#     {"model": "BMW 230", "mpg": 27.5},
+#     {"model": "Ford Edge", "mpg": 24.1}
+#   ]
+# }
+
+# print(json.dumps(x,indent=3, separators=(". ", "= "), sort_keys=True))
+
+# cars = ["ford", "volvo", "bmw"]
+
+# # x = len(cars)
+# # for x in cars:  
+# #     print(x)
+# cars.append("lexus")
+# print(cars)
+
+# txt = "The best things in life are free!"
+# if "free" in txt:
+#   print("Yes, 'free' is present.")
+# else:
+#     print("No, 'free' is not present")
+
+# a = "Hello, world"
+# x = (a.replace('H', 'B'))
+# print(x)
+
+# x = 1
+# a = float(x)
+# b = str(a)
+
+# print(a)
+# print(type(a))
+
+
+# print("/nMultiplication Table/n") 
+
+# for numbers in range(1, 13):
+#     for multiplier in range(1, 13):
+        
+#         print(f'{numbers} x {multiplier} = {numbers * multiplier}')
 

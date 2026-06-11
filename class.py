@@ -42,7 +42,20 @@
 #print(var3[1:8:2]) #This will print the characters from index 1 to index 7 (the character at index 8 is not included) from the string var3, which is "information".
 # print(var3[1::3]) #This will print the characters from index 1 to index 7 (the character at index 8 is not included) from the string var3, which is "information". The step of 2 means it will print every second character in that range. So it will print "nfrto".
 
-# my_list = ["orange", "apple" ,"mango", "banana", "grape", "cucumber", "papaya", "watermelon"]
+
+
+# my_list1 = ["orange", "apple" ,"mango", "banana", "grape", "orange", "cucumber", "papaya", "watermelon"]
+# my_list2 = ["cow", "cat"]
+
+# numbers = [i for i in range(51) if i % 5==0] 
+# print(numbers)
+
+# my_list1.append
+# print(my_list1)
+# my_list3 = [my_list1[fruit_items] for fruit_items in range(len(my_list1)) if fruit_items % 2 == 1]
+# print(my_list3)
+
+# print(my_list2 + my_list1)
 # # print(my_list[4])
 
 # fruit1 = my_list[4]
@@ -53,3 +66,30 @@
 # var1= "Obi is a boy"
 # var2= "Ada is a girl"
 # print(var1 +" "+ var2) #The + operator is used to concatenate (combine) two strings. In this case, it will combine the string var
+
+# tuple_1 = ("orange", "apple" ,"mango", "banana", "grape", "orange", "cucumber", "papaya", "watermelon")
+
+# print(type(tuple_1))
+# print(len(tuple_1))
+# print(tuple_1[6])
+
+# x = list(tuple_1) #how to update a tuple
+# x.append("egg")
+# tuple_1 = tuple(x)
+# print(tuple_1)
+
+
+# set_1 = {"orange", "apple" ,"mango", "banana", "grape", "orange", "orange", "papaya", "mango", "apple"}
+# # set_1.add("cucumber")
+# for fruits in set_1:
+#     print(set_1)
+
+# dict_1 = { "name" : "eric", "other_name" : "chinedu", "age" : 21 }
+# print(dict_1)
+
+a = 35
+b =50 
+if a>b:
+    print("a is greater") 
+else:
+    print("b is greater")
