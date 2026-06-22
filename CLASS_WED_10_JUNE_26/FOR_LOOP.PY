@@ -37,15 +37,23 @@
 #         print(f'{key}: {value}')
     
 
-db_config = {
-        "host" : ["db.techrise.ng", "Red"],
-        "port" : [5432, 564],
-        "name" : ["analytics_db", "Simple"],
-        "max_connection" : [50, 40]           
-}
+# db_config = {
+#         "host" : ["db.techrise.ng", "Red"],
+#         "port" : [5432, 564],
+#         "name" : ["analytics_db", "Simple"],
+#         "max_connection" : [50, 40]           
+# }
 
-for key, values in db_config.items():
-    print(values)
-    # for value in values:
-    #     print (value)
-        
+# for key, values in db_config.items():
+#     print(values)
+#     # for value in values:
+#     #     print (value)
+
+
+name = 'obi'  
+def greet():
+        name = 'ada'
+        print(name)
+       
+print(name) 
+greet()

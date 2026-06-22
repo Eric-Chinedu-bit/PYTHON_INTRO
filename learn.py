@@ -130,3 +130,36 @@
         
 #         print(f'{numbers} x {multiplier} = {numbers * multiplier}')
 
+import csv
+import os
+
+
+
+filename = str(input("Enter the name of the csv file: "))
+
+if os.path.exists(filename):
+    print("File existing")
+else:
+    print("File does not exit. Creating file")
+    with open(filename, mode = 'w', newline = '') as file:
+        writer = csv.writer(file)                              # Creates the file
+        
+        writer.writerow(["Name", "Age", "Gender"])             # Header row
+
+count = 1
+
+while count <4:
+
+    print("Enter credentials")
+    
+    name = input("Enter your name: ")
+    age = input("Enter your age: ")
+    gender = input("Enter your gender: ")
+
+    with open(filename, mode = 'a', newline = '') as file:
+        writer = csv.writer(file)
+        writer.writerow ([name, age, gender]) 
+    
+    count += 1
+    
+print("Information successfully written to the csv file")  
